@@ -7,7 +7,7 @@ window.PORTAL_DATA = {
   jobs: [
     {
       title: "HURL Various Post Online Form 2026",
-      href: "HURL JOB-1.html",
+      href: "HURL Post-1.html",
       terms: "HURL Various Post Online Form 2026",
     },
     {
